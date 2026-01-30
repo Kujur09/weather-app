@@ -1,0 +1,38 @@
+body{
+    box-sizing: border-box;
+    background-color: rgb(43, 52, 177);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+.main{
+    /* border: 2px solid red; */
+    width: 25%;
+    height: 50%;
+    background: #237291;
+    background: linear-gradient(90deg, rgba(35, 114, 145, 1) 0%, rgba(54, 168, 102, 1) 50%, rgba(184, 173, 95, 1) 100%);
+    margin: 8% auto;
+    border-radius: 6px;
+    padding: 8px;
+
+}
+
+.search{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.search input{
+    padding: 6px;
+    width: 15rem;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+
+
+.search-btn img{
+    width: 25px;
+}
