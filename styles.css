@@ -19,6 +19,7 @@ body{
     border-radius: 20px;
     text-align: center;
     padding: 40px 35px;
+    
 }
 
 .search{
@@ -57,4 +58,30 @@ body{
     width: 46px;
     position: relative;
     top: 5.5px;
+}
+
+
+
+.weather{
+    padding: 1rem;
+    /* border: 2px solid black; */
+}
+.weather img{
+    width: 8rem;
+}
+
+.temp{
+    font-size: 40px;
+}
+
+.col1 img, .col2 img {
+    width: 3rem;
+}
+
+.details{
+    padding: 2rem;
+    width: 23.5rem;
+    display: flex;
+    /* border: 2px solid red; */
+    justify-content: space-between;
 }
